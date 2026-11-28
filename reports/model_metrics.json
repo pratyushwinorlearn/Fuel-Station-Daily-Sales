@@ -1,0 +1,147 @@
+{
+  "input_sha256": {
+    "train": "19d95266fc7eabbc933adbdcc6a2ecb6a9c5d938c9fe412bf8816b6ace673ccc",
+    "later": "d8ec0abc60de10b519cdaf4b376302d220e0b437f3c2aa7e5d46fa3bc846bb79",
+    "holdout": "1ebac37a2060d60d4593243bcb83edd0e9dd6672aedaddb6a2de9e1d7bd5ba8d"
+  },
+  "tracking": {
+    "experiment_name": "MP237-Initial-Training",
+    "best_run_id": "5f9298d4b2f24eeb8143ff48e7faf9b4",
+    "registered_model_name": "mp237-fuel-sales",
+    "champion_version": 2
+  },
+  "v1": {
+    "experiment_name": "MP237-Initial-Training",
+    "experiment_id": "2",
+    "best_run_id": "5f9298d4b2f24eeb8143ff48e7faf9b4",
+    "selected_candidate": "interaction_ridge",
+    "candidates": [
+      {
+        "candidate": "median",
+        "mae_validation": 4029.222222222222,
+        "run_id": "5325b852c4f94102b6fa29e084c45176",
+        "experiment_id": "1"
+      },
+      {
+        "candidate": "ridge",
+        "mae_validation": 1014.1342712641173,
+        "run_id": "9703b8ee5d7a4d189405e32e82c5cc76",
+        "experiment_id": "2"
+      },
+      {
+        "candidate": "interaction_ridge",
+        "mae_validation": 954.507528015306,
+        "run_id": "5f9298d4b2f24eeb8143ff48e7faf9b4",
+        "experiment_id": "2"
+      },
+      {
+        "candidate": "hist_gradient_boosting",
+        "mae_validation": 1135.5488514945314,
+        "run_id": "4d13d36cc7d04b5eb1f9d46acf3ec84d",
+        "experiment_id": "2"
+      }
+    ],
+    "fit": {
+      "rows": 820,
+      "first_date": "2026-01-01",
+      "last_date": "2026-05-24"
+    },
+    "validation": {
+      "rows": 180,
+      "first_date": "2026-05-25",
+      "last_date": "2026-06-30"
+    },
+    "refit_rows": 1000
+  },
+  "monitoring": {
+    "psi": {
+      "highway_distance_km": 0.06854999427990753,
+      "nearby_pumps": 0.018727128754216234,
+      "price_rs": 2.7606535113096724,
+      "trucks_passing": 0.053607519016056863,
+      "temp_c": 0.036645195801441585,
+      "staff": 0.03354073653900168
+    },
+    "most_drifted_feature": "price_rs",
+    "target_psi": 1.2057758938471668,
+    "numeric_missing": {
+      "train": {
+        "highway_distance_km": 0,
+        "nearby_pumps": 0,
+        "price_rs": 0,
+        "trucks_passing": 0,
+        "temp_c": 0,
+        "staff": 68
+      },
+      "later": {
+        "highway_distance_km": 0,
+        "nearby_pumps": 0,
+        "price_rs": 0,
+        "trucks_passing": 0,
+        "temp_c": 0,
+        "staff": 0
+      }
+    },
+    "categorical_drift": {
+      "ownership": {
+        "train_share": {
+          "public_sector": 0.519,
+          "private": 0.315,
+          "cooperative": 0.166
+        },
+        "later_share": {
+          "public_sector": 0.4666666666666667,
+          "private": 0.37,
+          "cooperative": 0.16333333333333333
+        },
+        "total_variation": 0.05500000000000001
+      },
+      "zone": {
+        "train_share": {
+          "Industrial": 0.413,
+          "City": 0.35,
+          "Highway": 0.237
+        },
+        "later_share": {
+          "Industrial": 0.42333333333333334,
+          "City": 0.3566666666666667,
+          "Highway": 0.22
+        },
+        "total_variation": 0.01700000000000003
+      }
+    },
+    "mae_by_group": {
+      "Highway": 775.8066996606722,
+      "City": 804.8368444065642,
+      "Industrial": 3798.052081932852
+    },
+    "worst_served_group": "Industrial",
+    "mae_v1_all_later": 2065.5779964485964,
+    "later_zero_targets": 16,
+    "later_fit": {
+      "rows": 210,
+      "first_date": "2026-07-01",
+      "last_date": "2026-08-13"
+    },
+    "later_check": {
+      "rows": 90,
+      "first_date": "2026-08-13",
+      "last_date": "2026-08-31"
+    },
+    "v2_fit_rows": 1210,
+    "v2_run_id": "d602bc6b6b6544529fc4381550240112",
+    "v2_experiment_id": "3",
+    "mae_v1_on_check": 2136.205007126209,
+    "mae_v2_on_check": 1869.681371278513,
+    "relative_improvement": 0.12476500848869569,
+    "decision": "promote"
+  },
+  "holdout": {
+    "rows": 250,
+    "champion_run_id": "d602bc6b6b6544529fc4381550240112",
+    "columns": [
+      "record_id",
+      "prediction"
+    ]
+  }
+}

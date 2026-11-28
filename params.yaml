@@ -1,0 +1,30 @@
+paths:
+  train: data/raw/train.csv
+  later: data/raw/later.csv
+  holdout: data/raw/holdout_features.csv
+  findings: reports/findings.yaml
+  champion: models/model.joblib
+  predictions: predictions/holdout_predictions.csv
+  cleaned_train: data/processed/train.csv
+  audit_report: reports/data_audit.json
+  metrics: reports/model_metrics.json
+
+target: litres_per_day
+
+training:
+  random_seed: 237
+  validation_fraction: 0.20
+  ridge_alpha: 1.0
+  interaction_ridge_alpha: 10.0
+  boosting_iterations: 160
+
+tracking:
+  baseline_experiment: MP237-Baseline
+  initial_experiment: MP237-Initial-Training
+  monitoring_experiment: MP237-Monitoring-Retraining
+  model_name: mp237-fuel-sales
+
+monitoring:
+  psi_bins: 10
+  later_fit_fraction: 0.70
+  minimum_mae_improvement: 0.12

@@ -1,0 +1,26 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "highway_distance_km",
+      "nearby_pumps",
+      "price_rs",
+      "trucks_passing",
+      "temp_c",
+      "staff",
+      "ownership",
+      "zone"
+    ],
+    "data": [
+      [
+        2.5,
+        4.0,
+        109.0,
+        800.0,
+        31.0,
+        8.0,
+        "private",
+        "Highway"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!requirements.txt
+!params.yaml
+!app/
+!app/**
+!src/
+!src/**
+!models/
+!models/model.joblib
+**/__pycache__/
+**/*.py[cod]

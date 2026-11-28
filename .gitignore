@@ -1,0 +1,26 @@
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+/.env
+/.env.*
+/mlruns/*
+!/mlruns/*/
+/mlruns/*/*
+!/mlruns/*/models/
+/mlruns/**/registered_model_meta
+/mlartifacts/
+/mlflow.db-shm
+/mlflow.db-wal
+/mlflow.db-journal
+
+# Original archive layout retained locally. Work from data/raw/.
+/data/train.csv
+/data/later.csv
+/data/holdout_features.csv
+/findings.yaml
+/data/processed/
+
+# Local group planning documents.
+/TASKS.md

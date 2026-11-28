@@ -1,0 +1,326 @@
+{
+  "data_sha256": "19d95266fc7eabbc933adbdcc6a2ecb6a9c5d938c9fe412bf8816b6ace673ccc",
+  "data_issues": {
+    "leaking_column": {
+      "present": false,
+      "column": null
+    },
+    "unit_mixup": {
+      "present": false,
+      "column": null,
+      "group_value": null,
+      "factor": null
+    },
+    "sentinel_value": {
+      "present": true,
+      "column": "staff",
+      "value": -1,
+      "count": 68
+    },
+    "duplicate_rows": {
+      "present": false,
+      "count": null
+    },
+    "stuck_sensor": {
+      "present": false,
+      "column": null,
+      "start_date": null,
+      "end_date": null
+    },
+    "target_typos": {
+      "present": true,
+      "count": 9
+    },
+    "spelling_variants": {
+      "present": true,
+      "column": "ownership",
+      "true_levels": 3
+    }
+  },
+  "evidence": {
+    "leaking_column": {
+      "train_only_non_target": [],
+      "target_correlations": {}
+    },
+    "unit_mixup": {
+      "highway_distance_km": {
+        "City": {
+          "min": 0.01,
+          "mean": 7.16157,
+          "max": 14.98
+        },
+        "Highway": {
+          "min": 0.12,
+          "mean": 7.32101,
+          "max": 14.96
+        },
+        "Industrial": {
+          "min": 0.02,
+          "mean": 7.46823,
+          "max": 14.92
+        }
+      },
+      "nearby_pumps": {
+        "City": {
+          "min": 0,
+          "mean": 4.84,
+          "max": 10
+        },
+        "Highway": {
+          "min": 0,
+          "mean": 4.92827,
+          "max": 10
+        },
+        "Industrial": {
+          "min": 0,
+          "mean": 5.16223,
+          "max": 10
+        }
+      },
+      "price_rs": {
+        "City": {
+          "min": 90.06,
+          "mean": 100.03171,
+          "max": 109.92
+        },
+        "Highway": {
+          "min": 90.06,
+          "mean": 99.6919,
+          "max": 109.86
+        },
+        "Industrial": {
+          "min": 90.0,
+          "mean": 100.0009,
+          "max": 109.93
+        }
+      },
+      "trucks_passing": {
+        "City": {
+          "min": 2,
+          "mean": 960.42,
+          "max": 1994
+        },
+        "Highway": {
+          "min": 1,
+          "mean": 1026.75105,
+          "max": 1964
+        },
+        "Industrial": {
+          "min": 2,
+          "mean": 1036.1477,
+          "max": 1998
+        }
+      },
+      "temp_c": {
+        "City": {
+          "min": 5.1,
+          "mean": 25.522,
+          "max": 45.9
+        },
+        "Highway": {
+          "min": 5.2,
+          "mean": 25.61899,
+          "max": 45.9
+        },
+        "Industrial": {
+          "min": 5.1,
+          "mean": 25.53027,
+          "max": 45.9
+        }
+      },
+      "staff": {
+        "City": {
+          "min": -1,
+          "mean": 10.72857,
+          "max": 20
+        },
+        "Highway": {
+          "min": -1,
+          "mean": 11.60759,
+          "max": 20
+        },
+        "Industrial": {
+          "min": -1,
+          "mean": 11.35351,
+          "max": 20
+        }
+      },
+      "litres_per_day": {
+        "City": {
+          "min": 5252,
+          "mean": 22169.42571,
+          "max": 278220
+        },
+        "Highway": {
+          "min": 6744,
+          "mean": 20175.8692,
+          "max": 207580
+        },
+        "Industrial": {
+          "min": 5468,
+          "mean": 19309.11138,
+          "max": 217110
+        }
+      }
+    },
+    "sentinel_value": {
+      "matches": [
+        [
+          68,
+          "staff",
+          -1
+        ]
+      ],
+      "invalid_by_column": {
+        "highway_distance_km": 0,
+        "nearby_pumps": 0,
+        "price_rs": 0,
+        "trucks_passing": 0,
+        "temp_c": 0,
+        "staff": 68,
+        "litres_per_day": 0
+      }
+    },
+    "duplicate_rows": {
+      "extra_exact_rows": 0,
+      "repeated_ids": 0
+    },
+    "stuck_sensor": {
+      "highway_distance_km": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 8.38
+      },
+      "nearby_pumps": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 4.0
+      },
+      "price_rs": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 92.52
+      },
+      "trucks_passing": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 1174.0
+      },
+      "temp_c": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 11.8
+      },
+      "staff": {
+        "days": 1,
+        "start_date": "2026-01-31",
+        "end_date": "2026-01-31",
+        "value": 5.0
+      }
+    },
+    "target_typos": {
+      "largest_regular": 35131,
+      "smallest_flagged": 114500,
+      "raw_target_mean": 20515.643,
+      "raw_target_median": 19318.5,
+      "raw_target_max": 278220,
+      "flagged_values": [
+        114500,
+        134470,
+        137700,
+        162890,
+        181220,
+        207580,
+        217110,
+        221400,
+        278220
+      ]
+    },
+    "spelling_variants": {
+      "raw_counts": {
+        "ownership": {
+          "public_sector": 438,
+          "private": 264,
+          "cooperative": 148,
+          "Public_Sector": 18,
+          "PUBLIC_SECTOR": 15,
+          "Private": 15,
+          "pub.": 14,
+          "public_sector ": 13,
+          "pri.": 11,
+          "public sector": 11,
+          " public_sector": 10,
+          " private": 9,
+          "private ": 8,
+          "PRIVATE": 8,
+          "cooperative ": 6,
+          " cooperative": 6,
+          "COOPERATIVE": 2,
+          "Cooperative": 2,
+          "coo.": 2
+        },
+        "zone": {
+          "Industrial": 413,
+          "City": 350,
+          "Highway": 237
+        }
+      },
+      "later_levels": {
+        "ownership": [
+          "cooperative",
+          "private",
+          "public_sector"
+        ],
+        "zone": [
+          "City",
+          "Highway",
+          "Industrial"
+        ]
+      },
+      "changed_ownership_rows": 150
+    },
+    "schema": {
+      "rows": 1000,
+      "types": {
+        "record_id": "object",
+        "date": "datetime64[ns]",
+        "highway_distance_km": "float64",
+        "nearby_pumps": "int64",
+        "price_rs": "float64",
+        "trucks_passing": "int64",
+        "temp_c": "float64",
+        "staff": "int64",
+        "ownership": "object",
+        "zone": "object",
+        "litres_per_day": "int64"
+      },
+      "missing_by_column": {
+        "record_id": 0,
+        "date": 0,
+        "highway_distance_km": 0,
+        "nearby_pumps": 0,
+        "price_rs": 0,
+        "trucks_passing": 0,
+        "temp_c": 0,
+        "staff": 0,
+        "ownership": 0,
+        "zone": 0,
+        "litres_per_day": 0
+      },
+      "invalid_dates": 0,
+      "missing_calendar_days": 0,
+      "date_start": "2026-01-01",
+      "date_end": "2026-06-30",
+      "fractional_count_rows": {
+        "nearby_pumps": 0,
+        "trucks_passing": 0,
+        "staff": 0
+      }
+    }
+  }
+}
